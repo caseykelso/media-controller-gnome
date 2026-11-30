@@ -93,7 +93,6 @@ pack: schemas
 		"--extra-source=$(CURDIR)/LICENSE" \
 		--schema=schemas/org.gnome.shell.extensions.media-controller.gschema.xml \
 		--force
-	cd $(SRC) && zip -q -u "$(CURDIR)/$(ZIP)" schemas/gschemas.compiled
 
 # Live extension logs. Ctrl-C to stop.
 logs:
